@@ -1,0 +1,14 @@
+Field,Description,Use in analysis
+appID,Steam application identifier,Identifier only
+name,Game title,Identification only
+release_date,Recorded release date,Chronological split and month features
+positive,Positive review count,Target construction only
+negative,Negative review count,Target construction only
+total_reviews,Positive plus negative reviews,15-review filter; not a predictor
+positive_review_rate,Positive divided by total reviews,Target construction only
+success,"1 if positive review rate >= 0.80, otherwise 0",Target
+price,Price recorded in the dataset snapshot; may not be launch price,EDA and primary model predictor; compared with a model excluding price
+genres,Recorded genre labels,One-hot candidate predictors
+categories,Recorded Steam category labels,Derived multiplayer/co-op/Early Access flags
+supported_languages,Recorded supported languages,Derived language count
+windows/mac/linux,Platform availability flags,Candidate predictors
